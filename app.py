@@ -25,8 +25,7 @@ st.set_page_config(
 )
 
 # Import and execute the review module
-# This will execute all the Streamlit components in review.py
 from ui import review
 
-# Note: review.py contains all the Streamlit logic and will execute when imported
-# No additional code needed here as the import executes the UI
+# Execute the main UI function
+review.main()
